@@ -16,27 +16,6 @@ A futuristic, cinematic movie discovery platform built with Flutter, featuring s
 - ⚡ **Smooth Animations** - 60fps animations powered by Flutter Animate
 - 🌟 **Cinematic Experience** - Movie detail pages with parallax effects and hero animations
 
-## 🎨 Design Elements
-
-- **Color Palette**: Dark background (#0A0A0F) with neon accents
-  - Neon Cyan (#00F5FF)
-  - Neon Pink (#FF007F) 
-  - Neon Gold (#FFD700)
-  - Neon Purple (#8A2BE2)
-  - Neon Green (#39FF14)
-
-- **Typography**: 
-  - Orbitron (Headers)
-  - Poppins (Titles)
-  - Inter (Body text)
-
-- **Effects**:
-  - Glassmorphism containers
-  - Neon glow effects
-  - Parallax scrolling
-  - 3D carousel transitions
-  - Smooth page transitions
-
 ## 🛠️ Tech Stack
 
 - **Framework**: Flutter 3.9.2
@@ -88,58 +67,6 @@ A futuristic, cinematic movie discovery platform built with Flutter, featuring s
    flutter run
    ```
 
-## 📱 Screenshots & Features
-
-### Splash Screen
-- Animated neon particles floating across the screen
-- Gradient logo with pulsing animation
-- Smooth loading progression
-
-### Home Screen
-- Glassmorphic search bar with real-time results
-- Auto-playing trending movies carousel with 3D effects
-- Genre selection cards with neon glow effects
-- Responsive movie grid with hover animations
-
-### Movie Details
-- Parallax hero section with movie poster
-- Comprehensive movie information with glassmorphic panels
-- Interactive rating displays and genre tags
-- Direct links to IMDb and sharing functionality
-
-### Favorites
-- Personal movie collection with swipe-to-delete
-- Beautiful empty state with call-to-action
-- Persistent storage across app sessions
-
-### About
-- App information with floating animations
-- Technology stack showcase
-- Credits and external links
-
-## 🔧 Configuration
-
-### Important: API Setup
-1. Get your free OMDb API key from [https://www.omdbapi.com/apikey.aspx](https://www.omdbapi.com/apikey.aspx)
-2. Open `lib/services/omdb_service.dart`
-3. Replace the placeholder with your key:
-   ```dart
-   static const String _apiKey = 'YOUR_API_KEY'; // Replace this!
-   ```
-
-### Building for Production
-
-```bash
-# Web build
-flutter build web --release
-
-# Android APK
-flutter build apk --release
-
-# Windows
-flutter build windows --release
-```
-
 ## 📂 Project Structure
 
 ```
@@ -162,53 +89,6 @@ lib/
     └── theme.dart          # App theme and styling
 ```
 
-## 🎯 Key Features Implementation
-
-### Neon Aesthetics
-- Custom color palette with vibrant neon colors
-- Glow effects using BoxShadow and gradients
-- Glassmorphism effects with opacity and blur
-
-### Smooth Animations
-- 60fps animations using Flutter Animate
-- Custom animation controllers for complex sequences
-- Parallax scrolling effects
-- Smooth page transitions
-
-### Responsive Design
-- Mobile-first approach
-- Flexible grid layouts
-- Adaptive typography and spacing
-- Cross-platform compatibility
-
-## 🎨 Customization
-
-### Modify Colors
-Edit `lib/utils/theme.dart` to change the color scheme:
-```dart
-static const Color neonCyan = Color(0xFF00F5FF);
-static const Color neonPink = Color(0xFFFF007F);
-```
-
-### Adjust Animations
-Modify animation durations in the same file:
-```dart
-class AppAnimations {
-  static const Duration fast = Duration(milliseconds: 200);
-  static const Duration medium = Duration(milliseconds: 400);
-}
-```
-
-## 🐛 Troubleshooting
-
-1. **API Key Issues**: Make sure you've replaced the placeholder API key
-2. **Dependencies**: Run `flutter clean` and `flutter pub get` if you encounter build issues
-3. **Performance**: The app is optimized for 60fps - ensure hardware acceleration is enabled
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
 ## 🙏 Acknowledgments
 
 - **OMDb API** for comprehensive movie database
@@ -219,7 +99,3 @@ This project is licensed under the MIT License.
 ---
 
 **Built with ❤️ using Flutter**
-
-*Experience the future of movie discovery with MovieVerse Wiki!*
-
-**Note**: Don't forget to add your OMDb API key to make the app fully functional!
